@@ -1,0 +1,81 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "Alert": {
+        "Code": "110971",
+        "Description": "Your invoice may vary from the displayed reference rates"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": { "Code": "03" },
+        "BillingWeight": {
+          "UnitOfMeasurement": { "Code": "LBS" },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "22.50"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "22.50"
+        },
+        "NegotiatedRateCharges": {
+          "TotalCharge": {
+            "CurrencyCode": "USD",
+            "MonetaryValue": "19.80"
+          }
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "5"
+        },
+        "RatedPackage": {
+          "TransportationCharges": { "CurrencyCode": "USD", "MonetaryValue": "22.50" },
+          "ServiceOptionsCharges": { "CurrencyCode": "USD", "MonetaryValue": "0.00" },
+          "TotalCharges": { "CurrencyCode": "USD", "MonetaryValue": "22.50" },
+          "Weight": "5.0",
+          "BillingWeight": { "UnitOfMeasurement": { "Code": "LBS" }, "Weight": "5.0" }
+        }
+      },
+      {
+        "Service": { "Code": "02" },
+        "BillingWeight": {
+          "UnitOfMeasurement": { "Code": "LBS" },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "45.00"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "45.00"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "2",
+          "DeliveryByTime": "23:00"
+        },
+        "RatedPackage": {
+          "TransportationCharges": { "CurrencyCode": "USD", "MonetaryValue": "45.00" },
+          "ServiceOptionsCharges": { "CurrencyCode": "USD", "MonetaryValue": "0.00" },
+          "TotalCharges": { "CurrencyCode": "USD", "MonetaryValue": "45.00" },
+          "Weight": "5.0",
+          "BillingWeight": { "UnitOfMeasurement": { "Code": "LBS" }, "Weight": "5.0" }
+        }
+      }
+    ]
+  }
+}

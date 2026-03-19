@@ -1,0 +1,6 @@
+{
+  "access_token": "eyJhbGciOiJSUzM4NCJ9.mock-token-payload.mock-signature",
+  "token_type": "Bearer",
+  "expires_in": 14399,
+  "issued_at": "1706745600000"
+}

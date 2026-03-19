@@ -1,0 +1,10 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "111210",
+        "message": "The requested service is invalid from the selected origin."
+      }
+    ]
+  }
+}
